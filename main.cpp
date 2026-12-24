@@ -11,6 +11,8 @@ int main() {
     count_ones_swar();
     parse_decimal_string_to_int();
     answer_range_sum_queries();
+    bubble_sort_early_exit();
+    parse_ipv4_dotted_decimal();
     radiant_canyon();
     prime_prism();
     lunar_meadow();

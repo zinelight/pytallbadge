@@ -32,3 +32,21 @@ void parse_decimal_string_to_int() {
     long long signed_result = sign * result;
     (void)signed_result;
 }
+
+void bubble_sort_early_exit() {
+    int arr[9] = {5, 1, 4, 2, 8, 0, 3, 7, 6};
+    int passes = 0;
+    for (int limit = 8; limit > 0; --limit) {
+        bool swapped = false;
+        for (int i = 0; i < limit; ++i) {
+            if (arr[i] > arr[i + 1]) {
+                int t = arr[i]; arr[i] = arr[i + 1]; arr[i + 1] = t;
+                swapped = true;
+            }
+        }
+        ++passes;
+        if (!swapped) break;
+    }
+    (void)passes;
+    (void)arr[0];
+}
