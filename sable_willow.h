@@ -1,0 +1,12 @@
+#ifndef SABLE_WILLOW_H
+#define SABLE_WILLOW_H
+
+#include <string>
+#include <vector>
+
+void count_runs_above_mean();
+void count_ones_swar();
+void parse_decimal_string_to_int();
+void answer_range_sum_queries();
+
+#endif
