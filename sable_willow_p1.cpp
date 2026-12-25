@@ -50,3 +50,17 @@ void bubble_sort_early_exit() {
     (void)passes;
     (void)arr[0];
 }
+
+void compute_ipv4_header_checksum() {
+    unsigned int header[10] = {0x4500u, 0x0073u, 0x0000u, 0x4000u, 0x4011u,
+                               0x0000u, 0xC0A8u, 0x0001u, 0xC0A8u, 0x00C7u};
+    unsigned int sum = 0u;
+    for (int i = 0; i < 10; ++i) {
+        sum += header[i];
+    }
+    while (sum >> 16) {
+        sum = (sum & 0xFFFFu) + (sum >> 16);
+    }
+    unsigned int result = (~sum) & 0xFFFFu;
+    (void)result;
+}

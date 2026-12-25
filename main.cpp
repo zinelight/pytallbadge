@@ -13,6 +13,8 @@ int main() {
     answer_range_sum_queries();
     bubble_sort_early_exit();
     parse_ipv4_dotted_decimal();
+    compute_ipv4_header_checksum();
+    split_by_delimiter();
     radiant_canyon();
     prime_prism();
     lunar_meadow();

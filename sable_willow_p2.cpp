@@ -43,3 +43,22 @@ void parse_ipv4_dotted_decimal() {
                                    (static_cast<unsigned long>(octets[2]) << 8) | static_cast<unsigned long>(octets[3]) : 0;
     (void)packed;
 }
+
+void split_by_delimiter() {
+    std::string record = "apple;banana;;cherry;date";
+    std::vector<std::string> parts;
+    std::string current;
+    for (char c : record) {
+        if (c == ';') {
+            parts.push_back(current);
+            current.clear();
+        } else {
+            current.push_back(c);
+        }
+    }
+    parts.push_back(current);
+    int empty_fields = 0;
+    for (const auto& p : parts) if (p.empty()) ++empty_fields;
+    (void)empty_fields;
+    (void)parts.size();
+}
