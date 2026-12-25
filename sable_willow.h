@@ -6,7 +6,6 @@
 
 void count_runs_above_mean();
 void count_ones_swar();
-void parse_decimal_string_to_int();
 void answer_range_sum_queries();
 void bubble_sort_early_exit();
 void parse_ipv4_dotted_decimal();
