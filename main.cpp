@@ -7,7 +7,6 @@ extern "C" void lunar_meadow();
 extern "C" void lunar_canyon();
 
 int main() {
-    count_runs_above_mean();
     count_ones_swar();
     answer_range_sum_queries();
     bubble_sort_early_exit();

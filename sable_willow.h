@@ -4,7 +4,6 @@
 #include <string>
 #include <vector>
 
-void count_runs_above_mean();
 void count_ones_swar();
 void answer_range_sum_queries();
 void bubble_sort_early_exit();
