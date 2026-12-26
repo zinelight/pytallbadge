@@ -13,6 +13,8 @@ int main() {
     parse_ipv4_dotted_decimal();
     compute_ipv4_header_checksum();
     split_by_delimiter();
+    count_runs_above_mean();
+    parse_decimal_string_to_int();
     radiant_canyon();
     prime_prism();
     lunar_meadow();

@@ -41,3 +41,17 @@ void compute_ipv4_header_checksum() {
     unsigned int result = (~sum) & 0xFFFFu;
     (void)result;
 }
+
+void count_runs_above_mean() {
+    std::vector<double> series = {1, 5, 6, 2, 3, 7, 8, 9, 1, 4};
+    double mean = 0.0;
+    for (double s : series) mean += s;
+    mean /= static_cast<double>(series.size());
+    int runs = 0;
+    bool in_run = false;
+    for (double s : series) {
+        if (s > mean && !in_run) ++runs;
+        in_run = s > mean;
+    }
+    (void)runs;
+}
